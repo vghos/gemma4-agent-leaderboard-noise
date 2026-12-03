@@ -1,0 +1,7 @@
+failure_type,budget_aware_base_6min,public_40call_config
+Edited every file the reference fix edits; wrong behaviour,8,12
+Never edited a file the reference fix edits,8,9
+Edited only some of those files,5,7
+No edit at all,7,2
+Session hit its time limit,3,1
+Syntax error in the final patch,1,1

@@ -1,0 +1,6 @@
+component,run_a_seconds,run_b_seconds
+Thinking tokens (decoding),176,144
+Answer text and tool-call arguments (decoding),70,71
+Context compaction calls (decoding and prefill),34,31
+Tools running in the sandbox,32,31
+Prompt prefill outside compaction,17,16
