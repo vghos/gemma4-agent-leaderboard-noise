@@ -87,14 +87,14 @@ handles = [Line2D([], [], marker="o", ls="", ms=8, mfc=c, mec=style.SURFACE, lab
            for f, c in colors.items()]
 handles += [Line2D([], [], marker="o", ls="", ms=9, mfc=style.SURFACE, mec=style.INK, mew=2,
                    label="final submission"),
-            Patch(facecolor=style.GRID, alpha=1.0, label="68% of gaps expected"),
-            Patch(facecolor=style.GRID, alpha=0.55, label="95% of gaps expected")]
+            Patch(facecolor=style.GRID, alpha=1.0, label="noise model: 68% band"),
+            Patch(facecolor=style.GRID, alpha=0.55, label="noise model: 95% band")]
 fig.legend(handles=handles, loc="lower left", ncol=3, bbox_to_anchor=(0.03, 0.005),
            handletextpad=0.4, columnspacing=1.4)
 
-style.title(fig, "Two halves of one run disagree by about two tasks, as predicted",
-            "My 12 submissions, each a single run scored on two disjoint halves of the test set.\n"
-            "Bands: the gap the noise model allowed before the private scores came out\n"
-            f"(σ = {SIGMA_BEFORE} tasks per pass). Observed spread of the gap: 1.9 tasks; "
-            f"model: {sd_gap:.1f}.\nBoth finals sitting on the diagonal is luck: about 1 chance in 30.")
+style.title(fig, "Public vs private score of my 12 submissions",
+            "Each submission is one run of the agent, scored on two disjoint halves of the test set.\n"
+            "Bands: noise model fixed before the private scores came out "
+            f"(σ = {SIGMA_BEFORE} tasks per run).\nStandard deviation of the public-private gap: 1.9 tasks observed, "
+            f"{sd_gap:.1f} predicted.\nBoth finals landing on the diagonal is chance: about 1 in 30 under the model.")
 style.save(fig, "fig_a_my_submissions")

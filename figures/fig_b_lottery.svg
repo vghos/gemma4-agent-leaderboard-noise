@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-03T11:09:49.472689</dc:date>
+    <dc:date>2026-12-03T15:43:29.453544</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -110,7 +110,7 @@ z
      <g id="line2d_10">
       <path d="M 59.616 282 
 L 642.528 282 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_11"/>
      <g id="text_11">
@@ -121,7 +121,7 @@ L 642.528 282
      <g id="line2d_12">
       <path d="M 59.616 252 
 L 642.528 252 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_13"/>
      <g id="text_12">
@@ -132,7 +132,7 @@ L 642.528 252
      <g id="line2d_14">
       <path d="M 59.616 222 
 L 642.528 222 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_15"/>
      <g id="text_13">
@@ -143,7 +143,7 @@ L 642.528 222
      <g id="line2d_16">
       <path d="M 59.616 192 
 L 642.528 192 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_17"/>
      <g id="text_14">
@@ -154,7 +154,7 @@ L 642.528 192
      <g id="line2d_18">
       <path d="M 59.616 162 
 L 642.528 162 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_19"/>
      <g id="text_15">
@@ -165,7 +165,7 @@ L 642.528 162
      <g id="line2d_20">
       <path d="M 59.616 132 
 L 642.528 132 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_21"/>
      <g id="text_16">
@@ -176,7 +176,7 @@ L 642.528 132
      <g id="line2d_22">
       <path d="M 59.616 102 
 L 642.528 102 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_23"/>
      <g id="text_17">
@@ -187,7 +187,7 @@ L 642.528 102
      <g id="line2d_24">
       <path d="M 59.616 72 
 L 642.528 72 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #e7e7e7; stroke-width: 0.8; stroke-linecap: square"/>
      </g>
      <g id="line2d_25"/>
      <g id="text_18">
@@ -195,7 +195,7 @@ L 642.528 72
      </g>
     </g>
     <g id="text_19">
-     <text style="fill: #666666; font: 10px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="30.79725" y="180" transform="rotate(-90 30.79725 180)">teams scoring 0.20 or more</text>
+     <text style="fill: #666666; font: 10px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle" x="30.79725" y="180" transform="rotate(-90 30.79725 180)">share of teams scoring 0.20 or more</text>
     </g>
    </g>
    <g id="line2d_26">
@@ -208,7 +208,7 @@ L 417.312 280.1193
 L 483.552 279.7743 
 L 549.792 278.5755 
 L 616.032 277.1187 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke-dasharray: 8,6; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 2"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke-dasharray: 8,6; stroke-dashoffset: 0; stroke: #f47230; stroke-width: 2"/>
    </g>
    <g id="patch_3">
     <path d="M 59.616 288 
@@ -230,9 +230,9 @@ L 417.312 244.4145
 L 483.552 216.534 
 L 549.792 144.6636 
 L 616.032 91.2309 
-" clip-path="url(#pc1e571e737)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
+" clip-path="url(#p0d47c18347)" style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="m28c7a6ed11" d="M 0 3.5 
+     <path id="m496efe7cb0" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -244,24 +244,24 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#pc1e571e737)">
-     <use xlink:href="#m28c7a6ed11" x="86.112" y="281.4435" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="152.352" y="276.8148" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="218.592" y="272.0316" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="284.832" y="265.8342" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="351.072" y="256.8603" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="417.312" y="244.4145" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="483.552" y="216.534" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="549.792" y="144.6636" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#m28c7a6ed11" x="616.032" y="91.2309" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+    <g clip-path="url(#p0d47c18347)">
+     <use xlink:href="#m496efe7cb0" x="86.112" y="281.4435" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="152.352" y="276.8148" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="218.592" y="272.0316" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="284.832" y="265.8342" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="351.072" y="256.8603" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="417.312" y="244.4145" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="483.552" y="216.534" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="549.792" y="144.6636" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m496efe7cb0" x="616.032" y="91.2309" style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
    <g id="text_20">
-    <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(519.470422 85.646634)">64% of the heaviest</text>
-    <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(507.692609 95.152822)">submitters show 0.20+</text>
+    <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(506.535812 85.646634)">64% of teams with 41+</text>
+    <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(501.779797 95.152822)">submissions show 0.20+</text>
    </g>
    <g id="text_21">
-    <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(501.770641 256.993656)">private board: at most 1.1%</text>
+    <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(490.153531 256.993656)">private leaderboard: at most 1.1%</text>
     <text style="fill: #191919; font: 8.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif" transform="translate(529.400953 266.499844)">in any group</text>
    </g>
    <g id="line2d_28">
@@ -274,9 +274,9 @@ L 417.312 279.2664
 L 483.552 279.7755 
 L 549.792 280.2165 
 L 616.032 282 
-" clip-path="url(#pc1e571e737)" style="fill: none"/>
+" clip-path="url(#p0d47c18347)" style="fill: none"/>
     <defs>
-     <path id="mb6beaaf243" d="M 0 3.5 
+     <path id="m02ac34131f" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -288,24 +288,24 @@ C -1.81853 3.131218 -0.928211 3.5 0 3.5
 z
 " style="stroke: #ffffff; stroke-width: 1.5"/>
     </defs>
-    <g clip-path="url(#pc1e571e737)">
-     <use xlink:href="#mb6beaaf243" x="86.112" y="281.4435" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="152.352" y="280.1481" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="218.592" y="282" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="284.832" y="280.1346" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="351.072" y="278.6481" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="417.312" y="279.2664" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="483.552" y="279.7755" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="549.792" y="280.2165" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
-     <use xlink:href="#mb6beaaf243" x="616.032" y="282" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+    <g clip-path="url(#p0d47c18347)">
+     <use xlink:href="#m02ac34131f" x="86.112" y="281.4435" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="152.352" y="280.1481" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="218.592" y="282" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="284.832" y="280.1346" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="351.072" y="278.6481" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="417.312" y="279.2664" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="483.552" y="279.7755" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="549.792" y="280.2165" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
+     <use xlink:href="#m02ac34131f" x="616.032" y="282" style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5"/>
     </g>
    </g>
   </g>
   <g id="text_22">
-   <text style="fill: #191919; font: 600 13px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="13.248" y="18.768281" transform="rotate(-0 13.248 18.768281)">More submissions, more public 0.20s; the private half kept almost none</text>
+   <text style="fill: #191919; font: 600 13px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="13.248" y="18.768281" transform="rotate(-0 13.248 18.768281)">Share of teams scoring 0.20 or more, by number of submissions</text>
   </g>
   <g id="text_23">
-   <text style="fill: #666666; font: 9.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="13.248" y="34.133906" transform="rotate(-0 13.248 34.133906)">Each submission is a fresh draw and the public board keeps the best one. The private board keeps the best of two finals, scored on unseen tasks.</text>
+   <text style="fill: #666666; font: 9.5px 'Segoe UI', 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: start" x="13.248" y="34.133906" transform="rotate(-0 13.248 34.133906)">The public leaderboard keeps each team's best submission; the private leaderboard keeps the better of two chosen finals, scored on other tasks.</text>
   </g>
   <g id="legend_1">
    <g id="line2d_29">
@@ -314,7 +314,7 @@ L 56.844 344.832188
 L 65.844 344.832188 
 " style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
     <defs>
-     <path id="m66829ce39d" d="M 0 3.5 
+     <path id="m0709669cd2" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -327,7 +327,7 @@ z
 " style="stroke: #ffffff"/>
     </defs>
     <g>
-     <use xlink:href="#m66829ce39d" x="56.844" y="344.832188" style="fill: #257de0; stroke: #ffffff"/>
+     <use xlink:href="#m0709669cd2" x="56.844" y="344.832188" style="fill: #257de0; stroke: #ffffff"/>
     </g>
    </g>
    <g id="text_24">
@@ -339,7 +339,7 @@ L 165.628687 344.832188
 L 174.628687 344.832188 
 " style="fill: none"/>
     <defs>
-     <path id="mae2b443319" d="M 0 3.5 
+     <path id="m254e89e17d" d="M 0 3.5 
 C 0.928211 3.5 1.81853 3.131218 2.474874 2.474874 
 C 3.131218 1.81853 3.5 0.928211 3.5 0 
 C 3.5 -0.928211 3.131218 -1.81853 2.474874 -2.474874 
@@ -352,7 +352,7 @@ z
 " style="stroke: #ffffff"/>
     </defs>
     <g>
-     <use xlink:href="#mae2b443319" x="165.628687" y="344.832188" style="fill: #f47230; stroke: #ffffff"/>
+     <use xlink:href="#m254e89e17d" x="165.628687" y="344.832188" style="fill: #f47230; stroke: #ffffff"/>
     </g>
    </g>
    <g id="text_25">
@@ -370,7 +370,7 @@ L 286.24275 344.832188
   </g>
  </g>
  <defs>
-  <clipPath id="pc1e571e737">
+  <clipPath id="p0d47c18347">
    <rect x="59.616" y="72" width="582.912" height="216"/>
   </clipPath>
  </defs>

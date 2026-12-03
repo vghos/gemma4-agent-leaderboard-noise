@@ -39,8 +39,8 @@ ax.set_xlabel("seconds per task (bar: mean of the two runs)")
 ax.grid(axis="y", visible=False)
 ax.tick_params(axis="y", colors=style.INK)
 
-style.title(fig, "About half of each task's time went to thinking tokens",
-            "Baseline agent, two runs on the same 30 bench tasks: 327 and 296 s per task on a "
-            "simulated grader clock\n(components rounded). Tools themselves took a tenth. "
-            "Fixed start-up phases per task (about 34 s) are not shown.")
+style.title(fig, "Time per task, by component",
+            "Baseline agent, two runs on the same 30 bench tasks (327 and 296 s per task on a "
+            "simulated grader clock).\nThinking took about half of the time, tool execution about a tenth. "
+            "Fixed start-up phases (about 34 s) not shown.")
 style.save(fig, "fig_d_time_per_task")

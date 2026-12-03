@@ -41,11 +41,11 @@ ax.set_xlim(0, 13.5)
 ax.set_xlabel("failed tasks, out of 32 failures per agent")
 ax.grid(axis="y", visible=False)
 
-handles = [Patch(facecolor=style.BLUE, label="Budget-Aware base, 6-minute cap"),
-           Patch(facecolor=style.AQUA, label="public 40-call configuration")]
+handles = [Patch(facecolor=style.BLUE, label="Budget-Aware base (6-minute cap)"),
+           Patch(facecolor=style.AQUA, label="Public 40-call config")]
 fig.legend(handles=handles, loc="lower left", ncol=2, bbox_to_anchor=(0.4, 0.005))
-style.title(fig, "Half of the failures touched the right files and got the change wrong",
-            "Each agent failed 32 of the same 55 bench tasks. 32 of the 64 failures edited some or all "
-            "of the files the\nreference fix edits. In earlier runs the agent opened the right file "
+style.title(fig, "Failure types of two agents on the same 55 bench tasks",
+            "Each agent failed 32 of the 55 tasks. In 32 of the 64 failures, the agent edited some or all "
+            "of the files\nthat the reference fix edits. In earlier runs, the agent opened the right file "
             "in 93 to 100% of tasks.")
 style.save(fig, "fig_e_failures")

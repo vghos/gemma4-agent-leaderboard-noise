@@ -52,7 +52,7 @@ I have four estimates of σ, from four different sources:
 
 ## What I found
 
-### 1. The public board measured submission count as much as skill
+### 1. Public scores and submission count
 
 The share of teams showing 0.20 or more in public rises from 0.2% among single-submission teams to 64% among teams with 41 or more submissions. On the private board it stays at or below 1.1% in every group. Of the 989 teams at 0.20+ in public, 11 stayed there. The rank correlation between the two boards is 0.66 overall and 0.09 within the public top 2,000; only 130 of the public top 723 stayed in the private top 723.
 
@@ -62,7 +62,7 @@ The best-of-N model, fitted on public scores alone, predicts the private share a
 
 ![Mean private score by public score](figures/fig_c_regression.png)
 
-### 2. The private reveal was an out-of-sample test of the noise model, and the model passed
+### 2. Out-of-sample test of the noise model
 
 Each submission is one run scored on two halves, so the gap between its public and private scores is noise with the agent held fixed. The model said that gap should have a standard deviation of about 2.2 tasks. Over my 12 submissions it was 1.93, with a mean of +0.08.
 
@@ -70,7 +70,7 @@ Both of my finals scored the same on both halves (10 and 10, 9 and 9). Under the
 
 ![My 12 submissions, public half against private half](figures/fig_a_my_submissions.png)
 
-### 3. The agents found the code; they failed at the change
+### 3. Where the agents failed
 
 On the bench, the baseline agent opened the file that needed fixing in 93 to 100% of tasks. It edited that file in only 57 to 70%, and made no edit at all in 13 to 27%. Of the runs that ended with no edit, 85% ran out of tool calls while still reading. When I classified 64 failures of two agents on the same 55 tasks, half had edited some or all of the right files and still got the behaviour wrong. A separate count of 73 failed final patches found 63% failing on behaviour or message assertions, and 27% on errors a quick check would catch (collection, a missing interface, a wrong call).
 
@@ -78,7 +78,7 @@ On the bench, the baseline agent opened the file that needed fixing in 93 to 100
 
 This is why the file localizer I built (top-3 accuracy 74% on dev tasks, 90% on the bench set) never got a GPU pass: it solved a problem the agent did not have.
 
-### 4. Thinking was where the time went, and it was not wasted
+### 4. Time per task
 
 About half of the agent's time per task went to thinking tokens; tools themselves took a tenth.
 
@@ -86,13 +86,13 @@ About half of the agent's time per task went to thinking tokens; tools themselve
 
 Turning thinking off cut output tokens by 69%. It also dropped the solved count from 23 to 16 of 55: in 15 tasks the agent read until its 39th of 40 tool calls without editing. Capping thinking at 1,024 tokens saved 9% of time with no measurable change in score.
 
-### 5. The ceiling was about ten tasks wide
+### 5. The ceiling
 
 Over three runs on 55 tasks, 18 were solved every time, 27 never, and only about 10 sat at the frontier. Ten coin-flip tasks give a per-pass σ of about 1.6, matching the leaderboard noise. Any mechanism would act on those ten tasks, so I put a realistic ceiling at 11 to 11.5 true tasks on the grader, not the 13 to 14 the public board suggested.
 
 ## What did not work, and why
 
-**A multi-agent design.** A root agent, a context-pack skill, a writer and a verifier. On a hard bench set it solved 11 and 12 of 25 tasks against my baseline's 7 and 10. On the grader it scored 0.08, then a second version 0.06, and my pre-written rule (0.10 or less means broken) dropped the family. The private half later showed version 1 at 9 tasks, the level of my baseline: probably not broken, just not better. Version 2 really was weak. A week after that decision I wrote down that a single submission selects nothing, and that applied to my own decision. My hard bench set had been built from the baseline's unstable and never-solved tasks, which may have flattered a design aimed at them. A bench should reproduce orderings you already know before you use it to rank new designs.
+**A multi-agent design.** A root agent, a context-pack skill, a writer and a verifier. On a hard bench set its first version solved 11 and 11 of 25 tasks against my baseline's 7 and 10. On the grader it scored 0.08, then a second version 0.06, and my pre-written rule (0.10 or less means broken) dropped the family. The private half later showed version 1 at 9 tasks, the level of my baseline: probably not broken, just not better. Version 2 really was weak. A week after that decision I wrote down that a single submission selects nothing, and that applied to my own decision. My hard bench set had been built from the baseline's unstable and never-solved tasks, which may have flattered a design aimed at them. A bench should reproduce orderings you already know before you use it to rank new designs.
 
 **Tools that answered the wrong question.** A context pack (F1 61% against a 70% threshold), a filter for self-written reproduction tests (27% good against 50%), and selectors among candidate patches (none beat a random non-empty patch by a full task). Each missed its threshold or, like the localizer, passed without mattering.
 

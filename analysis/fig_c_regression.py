@@ -55,7 +55,7 @@ ax.vlines(ks, q25, q75, color=style.BLUE, lw=2, alpha=0.35, zorder=2)
 ax.plot(ks, model, color=style.ORANGE, lw=2, ls=(0, (4, 3)), zorder=3)
 ax.plot(ks, mean, color=style.BLUE, lw=0, marker="o", ms=7, mec=style.SURFACE, mew=1.5, zorder=4)
 
-for label, kp, kq, xy, ha in [("me: 10 → 10 tasks\npublic rank 3,390 → private 965", 10, 10, (6.6, 11.6), "left")]:
+for label, kp, kq, xy, ha in [("my entry: 10 → 10 tasks\npublic rank 3,390 → private 965", 10, 10, (6.6, 11.6), "left")]:
     ax.scatter([kp], [kq], s=80, facecolor=style.SURFACE, edgecolor=style.INK, linewidth=1.8, zorder=5)
     ax.annotate(label, (kp, kq), xytext=xy, fontsize=8.5, color=style.INK, ha=ha,
                 arrowprops=dict(arrowstyle="-", color=style.INK_2, lw=0.8, shrinkB=6))
@@ -72,12 +72,12 @@ ax.set_ylabel("private score, tasks out of 58")
 
 handles = [
     Line2D([], [], color=style.BLUE, lw=0, marker="o", ms=7, mec=style.SURFACE,
-           label="observed mean (bar: middle half of teams)"),
+           label="observed mean (bar: interquartile range)"),
     Line2D([], [], color=style.ORANGE, lw=2, ls=(0, (4, 3)),
            label=f"best-of-N model, from public scores only (σ = {sigma:.1f})"),
 ]
 fig.legend(handles=handles, loc="lower left", ncol=2, bbox_to_anchor=(0.07, 0.005))
-style.title(fig, "Above nine public tasks, five more bought less than one private task",
-            f"Mean private score by public score, {len(rows):,} teams (the first-place entry is left out). "
-            "Teams at 0.24 in public\naveraged 9 tasks in private, like teams at 0.18.")
+style.title(fig, "Mean private score by public score",
+            f"{len(rows):,} teams, first-place entry excluded. Above 9 public tasks, 5 more bought less than 1 private task:\n"
+            "teams at 0.24 in public averaged 9 tasks in private, like teams at 0.18.")
 style.save(fig, "fig_c_regression")
